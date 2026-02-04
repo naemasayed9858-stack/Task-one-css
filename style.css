@@ -1,0 +1,162 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    /* font-family: "Lobster", sans-serif; */
+}
+/* @import url('https://fonts.googleapis.com/css2?family=Lobster&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap'); */
+@font-face {
+    font-family: 'naema';
+    src: url('../font/Roboto/Roboto-VariableFont_wdth\,wght.ttf') format('ttf');
+    font-style: normal;
+    font-weight: 300PX;
+}
+header {
+    font-family: 'naema';
+background-color: #eee;
+height: 90px;
+width: 100%;
+position: sticky;
+top: 0;
+
+}
+.logo {
+margin: 30px;
+}
+ul {
+margin: -60px 120px;
+list-style-type: none;
+/* text-indent: 30px; */
+}
+ul li {
+display: inline-block;
+}
+ul li a{
+color: black;
+text-decoration: none;
+padding: 10px;
+
+}
+ul li a:hover {
+color: blueviolet;
+} 
+#gallery  {
+background-image: url('cover.jpg');
+background-size: cover;
+height: 900px;
+color: white;
+}
+.photo {
+padding: 20px;
+text-align: center;
+padding: 100px;
+}
+.photo h1 {
+font-size: 150px;
+padding-top: 170px;
+text-shadow: 5px 5px 7px red , -5px 5px 7px rgb(34, 208, 224);
+}
+.photo h2 {
+font-size: 60px;
+margin-top: 50px;
+color: rgb(13, 172, 172);
+}
+input
+ {
+margin-top: 80px;
+width: 550px;
+padding:15px ;
+border-radius: 25px;
+}
+button {
+margin-top: 20px;
+width: 550px;
+padding:15px ;
+border-radius: 25px;
+font-weight: bold;
+background-color: rgb(8, 206, 206);
+color: white;
+}
+button:hover {
+transform: scale(1.1);
+background-color: rgb(116, 231, 237);
+}
+
+
+input:focus {
+background-color: rgb(228, 255, 255);
+outline: none;
+}
+.homee {
+padding-top: 170px;
+height: 900px;
+background-image: linear-gradient(to top,rgb(6, 39, 50),rgb(123, 190, 205));
+text-align: center;
+text-align: center;
+}
+.homee h2 {
+font-weight: bold;
+font-size: 130px;
+color: rgb(255, 255, 255);
+}
+.icons {
+margin-top: 340px;
+background-color: #dcdbdb;
+text-align: center;
+height: 250px;
+}
+.one {
+display: inline-block;
+padding: 30px;
+margin-top: 60px;
+font-size: 30px;
+
+}
+.contactt {
+height: 900px;
+text-align: center;
+}
+.text {
+padding-top: 300px;
+text-align: center;
+font-size: 50px;
+padding-left: -60px;
+font-weight: bold;
+}
+.pho img {
+margin: 100px 150px;
+width:300px;
+height: 700px;
+float: right;
+}
+footer {
+text-align: center;
+background-color: rgb(58, 58, 58);
+}
+footer p {
+padding: 30px;
+color: white;
+border: 1px solid rgb(217, 211, 211);
+}
+footer a {
+text-decoration: none;
+color: bisque;
+}
+p:hover {
+color: rgb(197, 64, 144);
+
+}
+a:active {
+    color: blue;
+}
+
+
+
+
+
+
+
+
+
+
+
+
